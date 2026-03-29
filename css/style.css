@@ -1,0 +1,82 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+    margin:30px;
+    
+
+}
+.img{
+    justify-content: center;
+    align-items: center;
+    margin-left: 35%;
+}
+.top{
+    font-size: larger;
+    text-transform: uppercase;
+    text-align: center;
+}
+.order{
+    text-align: justify;
+    margin-left: 70px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    width: 65%;
+    
+}
+.obj{
+    margin-left: 70px;
+    line-height: 2;
+    
+}
+section h1 span{
+          background: linear-gradient(to right,rgb(66, 152, 185), #032429);
+            padding: 10px 50px;
+            border-radius: 20px;
+            color: white;
+            
+}
+.con{
+    text-align: justify;
+    margin-bottom: 10px;
+    padding-bottom: 4px;
+    margin-left: 30px;
+    
+}
+.sub{
+    margin-bottom: 10px;
+    padding-bottom: 4px;
+}
+#main-content{
+    background-color: lightgray;
+    margin-left: 30px;
+}
+.skill{
+    margin-bottom: 20px;
+    width: 400px;
+}
+.skill-name{
+    margin-bottom: 8px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+.progress-bar{
+    background-color: #555;
+    height: 10px;
+    border-radius: 2px;
+    width: 100%;
+
+}
+.progress-fill{
+    background-color: rgb(144, 153, 238);
+    height: 100%;
+    border-radius: 2px;
+    transition: width 1s ease-in-out;
+}
